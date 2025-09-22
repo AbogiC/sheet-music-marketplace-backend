@@ -1,0 +1,9 @@
+/node_modules
+/package-lock.json
+/netlify/functions/node_modules
+/netlify/functions/package-lock.json
+
+/uploads
+.env
+# Local Netlify folder
+.netlify
